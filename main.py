@@ -728,6 +728,7 @@ class MainWindow(QMainWindow):
     def logout(self):
         self.app.show_login()
 
+    MANY_THRESHOLD = 5
     def load_product(self):
         self.products = fetch_all_products()
         if not self.products:
