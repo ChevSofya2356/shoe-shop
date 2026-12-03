@@ -75,7 +75,7 @@ def fetch_all_products():
                 }
                 products.append(product)
     except Exception as e:
-        QMessageBox.warning(None, "Ошибка БД", f"Ошибка при загрузке товаров:\n{e}")
+        QMessageBox.critical(None, "Ошибка БД", f"Не удалось подключиться к базе данных:\n{e}\n\nПроверьте файл config.ini или db_config.py")
     finally:
         conn.close()
     return products
