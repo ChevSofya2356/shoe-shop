@@ -765,6 +765,8 @@ class MainWindow(QMainWindow):
             f"<b>Цена:</b> {price_text}<br>"
             f"<b>Единица измерения:</b> {prod['unit']}<br>"
             f"<b>Наличие:</b> Много<br>"
+            f"<b>Наличие:</b> Мало<br>"
+            f"<span style='background-color:{quantity_color};'><b>много товаров:</b> {prod['quantity']}</span>"
         )
         self.parametr.setText(info)
         self.parametr.setTextFormat(Qt.RichText)
