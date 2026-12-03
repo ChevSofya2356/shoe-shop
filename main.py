@@ -762,7 +762,7 @@ class MainWindow(QMainWindow):
             f"<b>Производитель:</b> {prod['manufacturer']}<br>"
             f"<b>Поставщик:</b> {prod['supplier']}<br>"
             f"<b>Цена:</b> {price_text}<br>"
-            f"<b>Единица измерения:</b> {prod['unit']}<br>"
+            f"<b>Наличие:</b> Мало<br>"
             f"<span style='background-color:{quantity_color};'><b>много товаров:</b> {prod['quantity']}</span>"
         )
         self.parametr.setText(info)
