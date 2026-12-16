@@ -26,3 +26,13 @@
 ## ER-диаграмма базы данных
 Основные таблицы: `tovar`, `orders`, `order_tovar`, `pvz`, `client`.
 ER-диаграмма находится в файле `docs/er_diagram.pdf`.
+## Постоянное хранение и сети
+
+### Именованный том
+Данные PostgreSQL хранятся в именованном томе `db_data`, который создаётся автоматически при запуске `docker compose up`.
+
+### Резервное копирование и восстановление
+Создание резервной копии:
+```bash
+docker compose exec db pg_dump -U shoe_user -d shoe_store -f /tmp/backup.sql
+docker compose cp db:/tmp/backup.sql ./backups/backup.sql
